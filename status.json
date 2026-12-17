@@ -1,17 +1,17 @@
 {
-  "date_checked_et": "2026-12-08",
-  "generated_at_utc": "2026-12-09T04:35:48.364Z",
+  "date_checked_et": "2026-12-16",
+  "generated_at_utc": "2026-12-17T00:41:30.988Z",
   "accounts": {
     "facebook": {
       "name": "Facebook Page (Faith Lutheran Church)",
       "required": 2,
-      "count": 3,
+      "count": 2,
       "passed": true
     },
     "instagram": {
       "name": "Instagram (@faithlutheranlouisville)",
       "required": 2,
-      "count": 4,
+      "count": 2,
       "passed": true
     },
     "youtube_faith_lutheran": {
